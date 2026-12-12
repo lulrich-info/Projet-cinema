@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="../scripts/search.js"></script>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Russo+One&family=Sen:wght@400..800&display=swap" rel="stylesheet">
+    <title>Recherche de films</title>
+</head>
+<body>
+    <header>
+     <nav>
+        <a href = "index.html" class="nav-link">Accueuil</a>
+        <a href="search.html" class="nav-link active">recherche</a>
+     </nav>
+    </header> 
+
+    <main>
+        <div class="barre-recherche">
+            <input type="search" id= "champ-recherche" placeholder = "Rechercher un film...">
+        </div>
+
+        <p id="message-info"></p>
+
+            <section id="resultats-recherche" class="grille-tendances">
+
+               <template id="template-carte">
+                 <article class="carte-film">
+                   <img class="film-affiche" src="" alt="">
+                   <div class="film-contenu">
+                     <h2 class="film-titre"></h2>
+                     <span class="film-annee"></span>
+                     <p class="film-description"></p>
+                     <a class="film-lien" href="#">En savoir plus</a>
+                   </div>
+                 </article>
+               </template>
+
+            </section>
+            
+            <button id="btn-charger-plus" type="button" style="display: none;">Charger plus</button>
+
+    </main>
+</body>
+</html>

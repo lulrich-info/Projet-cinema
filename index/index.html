@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="../scripts/Script.js"></script>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Russo+One&family=Sen:wght@400..800&display=swap" rel="stylesheet">
+    <title>page d'acceuil du cinema</title>
+</head>
+
+<body>
+   <header>
+    <nav>
+        <a class="nav-link active">Accueuil</a>
+        <a href="search.html" class="nav-link">recherche</a>
+    </nav>
+   </header> 
+
+   <h1>films tendances</h1>
+
+   <main id="grille-films" class="grille-tendances">
+        <template id="template-carte">
+          <article class="carte-film">
+            <img class="film-affiche" src="" alt="">
+            <div class="film-contenu">
+                <h2 class="film-titre"></h2>
+                <span class="film-annee"></span>
+                <p class="film-description"></p>
+                <a class="film-lien" href="#">En savoir plus</a>
+            </div>
+          </article>
+        </template>
+   </main>
+
+   <section>
+      <h2>Films de 2024</h2>
+      <div id="grille-2024" class="grille-tendances"></div>
+      <button id="btn-charger-2024" type="button">Charger plus de films de 2024</button>
+   </section>
+</body>
+</html>
