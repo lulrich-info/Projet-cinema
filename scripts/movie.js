@@ -28,7 +28,7 @@ async function afficherDetails(){
         filmGenre.textContent = film.Genre;
         filmActeurs.textContent = film.Actors;
         filmDvd.textContent = formaterDateFR(film.DVD)
-        film.Rantings.forEach(note => {
+        film.Ratings.forEach(note => {
             const li = document.createElement('li');
             li.textContent = `${note.Source} : ${note.Value};`
             filmNotes.appendChild(li)
